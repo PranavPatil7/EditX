@@ -1,7 +1,6 @@
-# GPU-Accelerated Levenshtein Distance Calculator
+# EditX – Scalable Large Scale Data Processing for AI and ML Systems                                    
 
-This repo holds a course project for Cyberinfrastructure at RIT. This project implements a GPU-accelerated version of the Levenshtein distance algorithm using PyCUDA. It's designed to efficiently compute the edit distance between two large strings, making it particularly useful for applications in bioinformatics, natural language processing, and data analysis. Please check the [project report](AcceleratingLevenshteinEditDistanceUsingGPUs.pdf) in this repo for more information.
-
+This repo holds a course project for Cyberinfrastructure at RIT. This project implements a GPU-accelerated version of the Levenshtein distance algorithm using PyCUDA. It's designed to efficiently compute the edit distance between two large strings, making it particularly useful for applications in bioinformatics, natural language processing, and data analysis.
 ## Background
 
 ### Levenshtein Distance
